@@ -34,7 +34,7 @@ services:
 
   valkey:
     <<: *hardening
-    image: valkey/valkey:9.2.0-alpine
+    image: valkey/valkey:9.2.1-alpine
     # Cache and rate-limit counters only: no persistence (NFR-9).
     command:
       [
