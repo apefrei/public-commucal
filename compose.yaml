@@ -186,7 +186,7 @@ services:
   mailpit:
     profiles: [local]
     <<: *hardening
-    image: axllent/mailpit:v1.34.0
+    image: axllent/mailpit:v1.34.1
     tmpfs: [/tmp]
     ports:
       - "${MAILPIT_BIND:-127.0.0.1}:${MAILPIT_PORT:-8025}:8025"
